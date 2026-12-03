@@ -50,6 +50,10 @@ I've been involved in a lot of tech groups in St. Louis:
 
 ![St Louis Gateway Arch and skyline, with Mississippi River in the foreground and sunset in the background](/images/stl-arch.jpeg "St Louis Gateway Arch and skyline")
 
+## Recipes
+
+Some [recipes](/recipes/) I've collected over the years, many from my mom.
+
 ## Hobbies
 
 - Computers
