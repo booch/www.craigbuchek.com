@@ -16,6 +16,7 @@ pagesListSuppressed: true
 
 ### Other Desserts
 
+- [Chess Pie]({{< ref "chess-pie" >}}) - a classic Southern pie
 - [Fantasy Fudge]({{< ref "fantasy-fudge" >}})
 - [Blockbuster Brownies]({{< ref "blockbuster-brownies" >}})
 
