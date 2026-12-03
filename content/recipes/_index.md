@@ -19,6 +19,10 @@ pagesListSuppressed: true
 - [Fantasy Fudge]({{< ref "fantasy-fudge" >}})
 - [Blockbuster Brownies]({{< ref "blockbuster-brownies" >}})
 
+## Side Dishes
+
+- [Turkey Dressing]({{< ref "turkey-dressing" >}})
+
 ## Entrees
 
 - [Salem Sausage]({{< ref "salem-sausage" >}})
