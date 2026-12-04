@@ -4,6 +4,8 @@ title: Concerts
 
 This is a list of all the concerts I've gone to. It's currently incomplete, but I hope to fix that as time permits.
 
+**Totals:** 95 concerts, with 90 different bands and artists.
+
 ## 2017
 
 | Band | Date | Venue | Went With | Comments |
