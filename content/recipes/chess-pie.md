@@ -6,7 +6,7 @@ title: Chess Pie
 with a simple filling of eggs, sugar, and butter, thickened with a little cornmeal.
 It's sweet and rich, a bit like the filling of a pecan pie, without the pecans.
 
-I'd meant to get a friend's recipe for years, but never did.
+I'd meant to get Tony Teasley's recipe for years, but never did.
 So this is a "canonical" version, based on comparing several classic recipes.
 
 Nobody knows for sure where the name came from.

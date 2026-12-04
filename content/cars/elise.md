@@ -43,6 +43,7 @@ Top speed is 150 mph. I doubt that I'll ever get it that fast, but I'll have a l
 - Wheelbase: 2.300 m (90.55")
 - Ground clearance: 135 mm (5.3")
 - Fuel efficiency: 23/27 mpg (I'm getting about 24-26)
+- VIN: SCCPC11145HL34817
 
 ## Comparisons
 
