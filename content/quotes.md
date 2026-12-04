@@ -6,7 +6,7 @@ These are quotes that I've collected from various places. I've categorized them 
 
 <style type="text/css">
 cite {display: block; margin-left: 1.5em;}
-blockquote {margin-bottom: 0; margin-left: 1em;}
+blockquote {margin-bottom: 1.5em; margin-left: 1em;}
 </style>
 
 ## Freedom
