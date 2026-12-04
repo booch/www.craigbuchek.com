@@ -157,7 +157,7 @@ Most bands link to their setlists on [setlist.fm](https://www.setlist.fm/attende
 | [Gordon Lightfoot](https://www.setlist.fm/setlist/gordon-lightfoot/2016/the-sheldon-st-louis-mo-7bfe6ad4.html) | June 19 | The Sheldon |  |  |
 | [Darius Rucker](https://www.setlist.fm/setlist/darius-rucker/2016/hollywood-casino-amphitheatre-maryland-heights-mo-5bffbbf4.html) | June 24 | Hollywood Casino (Riverport) Amphitheatre | Beth |  |
 | [America](https://www.setlist.fm/setlist/america/2016/river-city-casino-st-louis-mo-7bff86cc.html) | June 26 | River City Casino | Beth |  |
-| Chris Stapleton | June 30 | The Fabulous Fox Theater | Beth |  |
+| [Chris Stapleton](https://www.setlist.fm/setlist/chris-stapleton/2016/the-fabulous-fox-theatre-st-louis-mo-b7a7596.html) | June 30 | The Fabulous Fox Theater | Beth |  |
 | [Paul McCartney](https://www.setlist.fm/setlist/paul-mccartney/2016/henry-w-maier-festival-park-marcus-amphitheater-milwaukee-wi-7bffee28.html) | July 8 | Marcus Ampitheater, Summerfest, Milwaukee | Beth | Excellent |
 | [Billy Idol](https://www.setlist.fm/setlist/billy-idol/2016/petrillo-music-shell-chicago-il-4bffcfb6.html) | July 9 | Taste of Chicago, Millennium Park | Beth, Dawn Lunsford and Aaron |  |
 | [Peter Gabriel and Sting](https://www.setlist.fm/setlist/sting-and-peter-gabriel/2016/henry-w-maier-festival-park-marcus-amphitheater-milwaukee-wi-33ffdcad.html) | July 10 | The Marcus Ampitheater, Summerfest, Milwaukee | Beth |  |
