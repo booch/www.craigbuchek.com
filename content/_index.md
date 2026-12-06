@@ -5,7 +5,7 @@ Hi, I'm Craig.
 
 ## Software
 
-I'm a Staff Software Engineer.
+I'm a Principal Software Engineer.
 If you're reading this, I'm probably interested in a new opportunity.
 [Here's my resume](https://resume.craigbuchek.com).
 
